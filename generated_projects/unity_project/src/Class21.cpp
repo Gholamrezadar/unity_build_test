@@ -1,0 +1,7 @@
+#include "Class21.h"
+
+Class21::Class21() {}
+
+std::string Class21::name() const {
+    return "Class21";
+}
