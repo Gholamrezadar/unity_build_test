@@ -22,6 +22,12 @@ def generate_project(base_dir: Path, project_name: str, num_files: int, unity: b
         # Header file
         header_code = f"""#pragma once
 #include <string>
+#include <vector>
+#include <map>
+#include <random>
+#include <iostream>
+#include <memory>
+#include <functional>
 
 class Class{i} {{
 public:
