@@ -8,3 +8,4 @@ include_directories(include)
 
 file(GLOB SOURCES src/*.cpp)
 add_executable(normal_project ${SOURCES})
+# set_target_properties(normal_project PROPERTIES UNITY_BUILD ON)
