@@ -32,11 +32,16 @@ std::string Class1::name() const {
 
 ## Comparison
 
-| Method                     | Build Time |
+| Method (Heavy includes)    | Build Time |
 | -------------------------- | ---------- |
 | Normal                     | 14700 ms   |
 | Unity                      | 750 ms     |
 | Normal + CMake Unity Build | 2000 ms    |
+
+| Method (Only `<string>`) | Build Time |
+| ------------------------ | ---------- |
+| Normal                   | 5500 ms    |
+| Unity                    | 600 ms     |
 
 Adding
 
